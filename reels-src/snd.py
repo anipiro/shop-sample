@@ -40,5 +40,6 @@ def mk(ev,extra):
 pen=[60,64,67,69,72,74,76,79,81,84,86,88]
 A=[(.5+i*.25,pen[i],.42) for i in range(12)]+[(3.5,91,.4)]
 B=[(.5,60,.5),(.5,67,.4),(1.25,64,.5),(1.25,71,.4),(2,67,.5),(2,76,.4)]+[(2.5+i*.125,[72,74,76,79][i],.38) for i in range(4)]+[(3+i*.125,[81,84][i],.38) for i in range(2)]+[(3.25+i*.125,[79,84,88][i],.38) for i in range(3)]+[(3.7,91,.35)]
-for n,e,x in(('flowers',A,lambda k,m:[]),('cake',B,lambda k,m:[(k(),t,.9) for t in(.5,1.25,2)])):
+C=[(.5+i*.125,[60,64,67,72][i%4]+(i//4)*4,.3) for i in range(12)]+[(2+i*.125,[72,76,79,81,84,86][i],.42) for i in range(6)]+[(2.75,60,.4),(2.75,67,.35),(3,91,.45),(3.25,64,.4),(3.25,71,.35)]+[(3.5+i*.06,[84,86,88,91,93,96][i],.24) for i in range(6)]
+for n,e,x in(('invite',C,lambda k,m:[(k(),t,.7) for t in(2.75,3.25)]),('flowers',A,lambda k,m:[]),('cake',B,lambda k,m:[(k(),t,.9) for t in(.5,1.25,2)])):
     s=mk(e,x);w=wave.open(n+'.wav','wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(R);w.writeframes((s*32767).astype('<i2').tobytes());w.close()
