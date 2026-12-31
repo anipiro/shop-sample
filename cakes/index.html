@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ka"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ტკბილი დღე, საკონდიტრო</title>
+<meta name="claude:search" content="Sample website for a small Georgian cake shop, in Georgian. A visitor picks cakes, sees the total with delivery, fills in the delivery details and gets a ready order message to send to the shop. Turquoise ground with drawn cakes. Also known as a cake shop landing page, online catalogue or order page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;700&family=Noto+Serif+Georgian:wght@800&display=swap">
+<style>
+:root{--pink:#8fd6cf;--pale:#fffaf2;--ink:#3a1a10;--leaf:#7a3b22;--red:#d6233b}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{color-scheme:light;margin:0;background:var(--pale);color:var(--ink);font:16px/1.6 'Noto Sans Georgian','DejaVu Sans',sans-serif;overflow-x:clip}
+h1,h2{font-family:'Noto Serif Georgian','DejaVu Serif',serif;font-weight:800;line-height:1.12;margin:0;text-wrap:balance}h2{font-size:clamp(27px,4vw,38px)}h3,p{margin:0}
+.w{max-width:1180px;margin:auto;padding-inline:20px}a{color:inherit}
+button,.btn{font-family:inherit;font-weight:600;font-size:16px;line-height:1.2;min-height:46px;padding:11px 20px;border:0;border-radius:6px;background:var(--leaf);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{background:#5c2a17}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+.note{background:var(--ink);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.hero{background:var(--pink)}.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;min-height:560px}
+.hero header{grid-column:1/-1;display:flex;justify-content:space-between;gap:16px;padding-top:18px;font-weight:700}.hero header span{font-size:20px}
+.hero h1{font-size:clamp(34px,5.2vw,52px)}.hero p{margin:18px 0 26px;font-size:17px;max-width:30em}
+#big{width:100%;height:480px;align-self:end;display:block}
+@media(max-width:720px){.hero .w{grid-template-columns:minmax(0,1fr);gap:8px}#big{height:330px}}
+</style>
+<p class="note">ეს საცდელი ნიმუშია. მაღაზია, ფასები და მისამართი გამოგონილია.</p>
+<section class="hero"><div class="w">
+<header><span>ტკბილი დღე</span><a href="#order">შეკვეთა</a></header>
+<div><h1>ტორტი თქვენი ზეიმისთვის</h1><p>აირჩიეთ ტორტი, მიუთითეთ დღე და შეკვეთა მზადაა. შეკვეთა მიიღება 2 დღით ადრე.</p><a class="btn" href="#list">ტორტების ნახვა</a></div>
+<svg id="big" viewBox="0 0 400 420" preserveAspectRatio="xMidYMax meet" role="img" aria-label="სამსართულიანი ტორტი მარწყვით, ალუბლითა და სანთლებით"></svg>
+</div></section>
+<style>
+#list{padding-block:64px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:28px 22px;margin-top:28px}
+.grid article{display:flex;flex-direction:column}.grid svg{width:100%;height:230px;border-radius:8px;display:block}
+.grid h3{font-size:18px;margin-top:14px}.grid p{font-size:15px;flex:1}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}.row b{font-size:22px}
+.step{display:flex;align-items:center;gap:4px}.step button{width:44px;min-height:44px;padding:0;font-size:22px}.step output{min-width:30px;text-align:center;font-weight:700}
+</style>
+<section id="list" class="w"><h2>ჩვენი ტორტები</h2><div class="grid" id="grid"></div></section>
+<style>
+#order{background:var(--leaf);color:#fff;padding-block:64px}#order .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}label{font-weight:600;font-size:15px}.full{grid-column:1/-1}
+input,textarea{width:100%;font-family:inherit;font-size:16px;line-height:1.4;min-height:48px;padding:11px 13px;margin-top:6px;border:0;border-radius:6px;background:#fff;color:var(--ink)}
+#order button{background:var(--pink);color:var(--ink)}#order button:hover{background:#fff}#order :focus-visible{outline-color:#fff}
+.sum{background:#fff;color:var(--ink);border-radius:8px;padding:24px;align-self:start}.sum ul{list-style:none;margin:14px 0;padding:0}.sum li{display:flex;justify-content:space-between;gap:12px;padding:7px 0}.sum .t{font-size:26px;font-weight:700;display:flex;justify-content:space-between;border-top:2px solid var(--pink);padding-top:14px}
+#msg{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--pale);border-radius:6px;padding:14px;margin-top:18px;font-size:15px}#err{color:#fff;font-weight:700;min-height:1.6em}
+@media(max-width:800px){#order .w{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="order"><div class="w">
+<div><h2>შეკვეთა</h2><form id="form" novalidate>
+<label>სახელი<input id="name" autocomplete="name"></label><label>ტელეფონი<input id="phone" type="tel" autocomplete="tel"></label>
+<label class="full">მისამართი<input id="addr" autocomplete="street-address"></label>
+<label>მიტანის დღე<input id="day" type="date"></label><label>სასურველი დრო<input id="time" type="time" min="10:00" max="20:00"></label>
+<label class="full">წარწერა ტორტზე ან სურვილი<textarea id="card" rows="2" maxlength="200"></textarea></label>
+<button class="full">შეკვეთის მომზადება</button><p id="err" class="full" role="alert"></p></form></div>
+<div class="sum" id="sum" aria-live="polite"><h3>თქვენი შეკვეთა</h3><ul id="lines"></ul><p class="t"><span>სულ</span><span id="total"></span></p>
+<div id="done" hidden><p id="msg"></p><button id="copy" type="button" style="margin-top:14px">ტექსტის კოპირება</button><p style="font-size:14px;margin-top:12px">ნამდვილ საიტზე ეს ღილაკი პირდაპირ მაღაზიის WhatsApp-ს ან Messenger-ს გახსნის.</p></div></div>
+</div></section>
+<style>
+.info{background:var(--pink);padding-block:52px}.info .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.info h3{font-size:19px;margin-bottom:6px}
+@media(max-width:700px){.info .w{grid-template-columns:minmax(0,1fr)}}footer{background:var(--ink);color:#fff;padding:22px 0;font-size:14px}
+</style>
+<section class="info"><div class="w"><div><h3>სამუშაო საათები</h3><p>ყოველდღე 10:00-20:00</p></div><div><h3>მისამართი</h3><p>რუსთავი, სატესტო ქუჩა 1</p></div><div><h3>მიტანა</h3><p>რუსთავში 7 ლარი. სხვა ქალაქში ფასს შეკვეთამდე გეტყვით.</p></div></div></section>
+<footer><div class="w">ტკბილი დღე, საცდელი ნიმუში. საიტი: ანი ფიროსმანაშვილი</div></footer>
+<script>{
+const $=i=>document.getElementById(i),FEE=7;
+
+const cake=(x,y,w,tiers,plate)=>{let o=`<ellipse cx="${x}" cy="${y+4}" rx="${w*.66}" ry="${w*.09}" fill="${plate}"/>`,b=y;tiers.forEach(([k,h,c,ic],i)=>{const W=w*k,t=b-h;o+=`<path d="M${x-W/2} ${t}V${b-W*.05}Q${x} ${b+W*.06} ${x+W/2} ${b-W*.05}V${t}Z" fill="${c}"/><ellipse cx="${x}" cy="${t}" rx="${W/2}" ry="${W*.09}" fill="${ic}"/>`;const n=6;let d=`M${x-W/2} ${t}`;for(let a=0;a<n;a++){const s=W/n,l=h*(a%2?.32:.5);d+=`q0 ${l} ${s/2} ${l}q${s/2} 0 ${s/2} ${-l}`}o+=`<path d="${d}Z" fill="${ic}"/>`;b=t});return[o,b]};
+const cherry=(x,y,r)=>`<path d="M${x} ${y-r}q${r*.2} ${-r*1.6} ${r*1.3} ${-r*2}" fill="none" stroke="#3f7d3a" stroke-width="${r*.22}"/><circle cx="${x}" cy="${y}" r="${r}" fill="#d6233b"/><circle cx="${x-r*.35}" cy="${y-r*.35}" r="${r*.22}" fill="#fff" opacity=".8"/>`;
+const berry=(x,y,r)=>`<path d="M${x-r} ${y-r*.5}Q${x-r} ${y+r*.6} ${x} ${y+r*1.2}Q${x+r} ${y+r*.6} ${x+r} ${y-r*.5}Q${x} ${y-r*1.1} ${x-r} ${y-r*.5}Z" fill="#e23a4e"/><path d="M${x-r*.7} ${y-r*.75}L${x} ${y-r*.35}L${x+r*.7} ${y-r*.75}L${x} ${y-r*1.15}Z" fill="#3f7d3a"/>${[[-.4,0],[.35,.05],[0,.5]].map(([a,b])=>`<circle cx="${x+a*r}" cy="${y+b*r}" r="${r*.09}" fill="#ffe1a8"/>`).join('')}`;
+const candle=(x,y,h,c)=>`<rect x="${x-3.5}" y="${y-h}" width="7" height="${h}" rx="2" fill="${c}"/><path d="M${x} ${y-h-17}q8 10 0 15q-8-5 0-15Z" fill="#ffb52e"/>`;
+{const [c,t]=cake(200,392,300,[[1,112,'#fff6ea','#f58fa8'],[.7,92,'#6b3320','#fff6ea'],[.42,70,'#fff6ea','#f58fa8']],'#3a1a10');$('big').innerHTML=c+candle(176,t+2,40,'#d6233b')+candle(200,t+5,46,'#ffb52e')+candle(224,t+2,40,'#d6233b')+[118,146,254,282].map((x,i)=>berry(x,i%3?268:273,13)).join('')+cherry(148,184,10)+cherry(252,184,10)}
+const mini=(bg,T,top)=>{const [c,t]=cake(130,196,150,T,'#fff');return`<rect width="260" height="230" fill="${bg}"/>${c}${top(t)}`};
+const items=[
+{n:'შოკოლადის ტორტი',d:'10-12 ნაჭერი, ალუბლით',p:70,s:mini('#ffd36b',[[1,82,'#6b3320','#8f4a2e']],t=>[88,116,144,172].map(x=>cherry(x,t-5,10)).join(''))},
+{n:'მარწყვის ტორტი',d:'10-12 ნაჭერი, ნაღების კრემით',p:75,s:mini('#8fd6cf',[[1,82,'#fff6ea','#f58fa8']],t=>[88,116,144,172].map(x=>berry(x,t-6,12)).join(''))},
+{n:'საბავშვო ტორტი',d:'2 სართული, სანთლებით და წარწერით',p:120,s:mini('#d6233b',[[1,62,'#fff6ea','#ffd36b'],[.62,48,'#8fd6cf','#fff6ea']],t=>candle(114,t+3,28,'#ffd36b')+candle(130,t+5,32,'#fff6ea')+candle(146,t+3,28,'#ffd36b'))},
+{n:'ხილის ტორტი',d:'8-10 ნაჭერი, სეზონური ხილით',p:65,s:mini('#f8b7c4',[[1,64,'#e9b872','#fff6ea']],t=>berry(92,t-5,11)+`<circle cx="118" cy="${t-7}" r="11" fill="#8cc152"/><circle cx="118" cy="${t-7}" r="4" fill="#f4f7d2"/>`+cherry(144,t-5,10)+`<circle cx="169" cy="${t-7}" r="10" fill="#f79a2b"/><circle cx="169" cy="${t-7}" r="6" fill="#ffc46b"/>`)}];
+const q=items.map(()=>0);let ready=false;
+$('grid').innerHTML=items.map((t,i)=>`<article><svg viewBox="0 0 260 230" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${t.n}">${t.s}</svg><h3>${t.n}</h3><p>${t.d}</p><div class="row"><b>${t.p} ₾</b><div class="step"><button type="button" data-i="${i}" data-s="-1" aria-label="${t.n}, ერთით ნაკლები">−</button><output id="q${i}">0</output><button type="button" data-i="${i}" data-s="1" aria-label="${t.n}, ერთით მეტი">+</button></div></div></article>`).join('');
+const sum=()=>q.reduce((s,n,i)=>s+n*items[i].p,0);
+const show=()=>{const s=sum();q.forEach((n,i)=>$('q'+i).textContent=n);$('lines').innerHTML=s?items.map((t,i)=>q[i]?`<li><span>${t.n} × ${q[i]}</span><span>${t.p*q[i]} ₾</span></li>`:'').join('')+`<li><span>მიტანა რუსთავში</span><span>${FEE} ₾</span></li>`:'<li>ჯერ არაფერი აგირჩევიათ.</li>';$('total').textContent=(s?s+FEE:0)+' ₾';if(!ready)$('done').hidden=true};
+const text=()=>['გამარჯობა! მინდა შევუკვეთო:',...items.map((t,i)=>q[i]?`• ${t.n} × ${q[i]}`:'').filter(Boolean),`სულ მიტანით: ${sum()+FEE} ₾`,`სახელი: ${$('name').value.trim()}`,`ტელეფონი: ${$('phone').value.trim()}`,`მისამართი: ${$('addr').value.trim()}`,$('day').value&&`დღე: ${$('day').value.split('-').reverse().join('.')} ${$('time').value}`.trim(),$('card').value.trim()&&`წარწერა/სურვილი: ${$('card').value.trim()}`].filter(Boolean).join('\n');
+$('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;q[i]=Math.min(20,Math.max(0,q[i]+ +b.dataset.s));ready=false;show()};
+$('form').oninput=()=>{ready=false;show()};
+$('form').onsubmit=e=>{e.preventDefault();const bad=!sum()?['ჯერ აირჩიეთ ტორტი.','']:!$('name').value.trim()?['მიუთითეთ სახელი.','name']:$('phone').value.replace(/\D/g,'').length<9?['შეამოწმეთ ტელეფონის ნომერი.','phone']:!$('addr').value.trim()?['მიუთითეთ მისამართი.','addr']:!$('day').value||$('day').value<$('day').min?['აირჩიეთ დღე, მინიმუმ 2 დღით ადრე.','day']:null;$('err').textContent=bad?bad[0]:'';if(bad){bad[1]?$(bad[1]).focus():$('list').scrollIntoView();return}ready=true;$('msg').textContent=text();$('done').hidden=false;$('copy').textContent='ტექსტის კოპირება';$('sum').scrollIntoView({block:'nearest'})};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('copy').textContent='დაკოპირდა'}catch{$('copy').textContent='მონიშნეთ ტექსტი და დააკოპირეთ'}};
+const now=new Date(Date.now()+2*864e5),iso=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);$('day').min=iso;
+const F=['name','phone','addr','day','time','card'],h=window.claude?.hot;h?.snapshot?.(()=>({q:[...q],f:F.map(i=>$(i).value)}));
+const boot=d=>{d?.q?.forEach((n,i)=>{if(i<q.length)q[i]=n});d?.f?.forEach((v,i)=>$(F[i]).value=v);show()};h?.ready?h.ready(boot):boot(h?.data);
+}</script></body></html>
